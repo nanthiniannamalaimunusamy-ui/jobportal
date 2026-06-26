@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Job Portal System
 
 Production-ready MERN job portal built as a monorepo with a React 19 + Vite client and an Express + MongoDB backend.
@@ -44,3 +45,6 @@ Copy the example environment files in `server/.env.example` and `client/.env.exa
 ## Notes
 
 Later phases will add the remaining domain models, job workflows, dashboards, AI resume matching, testing, and deployment hardening.
+=======
+# jobportal
+>>>>>>> a36a443a8b38c76cf5e11a95300f2fdfe0e6fc88
